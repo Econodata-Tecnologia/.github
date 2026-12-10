@@ -10,7 +10,7 @@ Para times de RevOps, a API v4 e o MCP levam essa inteligência para o CRM, as a
 - [MCP para agentes de IA](https://econodata-tecnologia.github.io/api-v4-docs/mcp.html): conecte Claude ou ChatGPT e peça os dados em português, sem código. Para contas com a API v4 liberada.
 - [Coleção do Postman](https://econodata-tecnologia.github.io/api-v4-docs/postman/econodata-api-v4.postman_collection.json): todos os endpoints já configurados. Importe no Postman e cole a sua chave na variável `apiKey`.
 - Já é cliente: gere a sua chave na tela [Chaves e Integrações](https://plat.econodata.com.br/#/integracoes-api) da plataforma. Ela aparece em contas com a API v4 liberada; se não estiver no menu do seu avatar, peça a liberação ao time da Econodata.
-- Ainda não é cliente: conheça a [API da Econodata](https://www.econodata.com.br/api?utm_source=github) e comece pelo trial.
+- Ainda não é cliente: conheça a [API da Econodata](https://www.econodata.com.br/api-trial?utm_source=github) e comece pelo trial.
 
 ## Bibliotecas
 
